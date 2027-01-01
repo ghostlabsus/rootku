@@ -1,0 +1,13 @@
+id=rootku
+title=RootKu
+subtitle=Root shell on Roku OS 16 via theme path traversal
+major_version=1
+minor_version=0
+build_version=0
+mm_icon_focus_hd=pkg:/assets/HomeUIcrash.bmp
+mm_icon_focus_sd=pkg:/assets/HomeUIcrash.bmp
+splash_screen_hd=pkg:/assets/HomeUIcrash.bmp
+splash_screen_sd=pkg:/assets/HomeUIcrash.bmp
+splash_color=#000000
+ui_resolutions=hd
+theme=pkg:/theme.xml
